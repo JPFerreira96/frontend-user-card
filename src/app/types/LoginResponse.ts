@@ -1,0 +1,1 @@
+type LoginResponse = { token: string };

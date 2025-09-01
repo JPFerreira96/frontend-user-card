@@ -1,0 +1,5 @@
+<mat-form-field appearance="outline" class="w-100">
+  <mat-label>{{ label }}</mat-label>
+  <input matInput [formControlName]="inputName" [type]="type" [placeholder]="placeholder">
+  <mat-icon matSuffix><ng-content></ng-content></mat-icon>
+</mat-form-field>

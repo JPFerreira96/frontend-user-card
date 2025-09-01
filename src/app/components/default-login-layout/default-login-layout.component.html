@@ -1,0 +1,26 @@
+<div class="login-wrapper">
+  <mat-card class="login-card">
+    <h2 class="title">{{ title }}</h2>
+
+    <ng-content></ng-content>
+
+    <div class="actions">
+      <button mat-flat-button color="primary" class="w-100"
+              [disabled]="disablePrimaryBtn" (click)="submit.emit()">
+        {{ primaryBtnText }}
+      </button>
+
+      <div class="or">ou</div>
+
+      <button mat-stroked-button color="primary" class="w-100"
+              (click)="navigate.emit()">
+        {{ secondaryBtnText }}
+      </button>
+    </div>
+  </mat-card>
+
+  <div class="hero">
+    <h3>You Should, MoveIt!</h3>
+    <img src="assets/login-hero.svg" alt="hero">
+  </div>
+</div>

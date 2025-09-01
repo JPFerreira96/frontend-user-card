@@ -1,0 +1,32 @@
+ <app-default-login-layout
+  title="Login into your account"
+  primaryBtnText="Login Now"
+  secondaryBtnText="Signup Now"
+  (submit)="submit()"
+  (navigate)="navigate()"
+  [disablePrimaryBtn]="loginForm.invalid || loading"
+>
+  <form [formGroup]="loginForm">
+    <app-primary-input
+      formControlName="email"
+      inputName="email"
+      type="email"
+      placeholder="example@email.com"
+      label="Email"
+    >
+      mail
+    </app-primary-input>
+
+    <app-primary-input
+      formControlName="password"
+      inputName="password"
+      type="password"
+      placeholder="your password"
+      label="Senha"
+    >
+      key
+    </app-primary-input>
+
+    <a class="small">Forgot your password?</a>
+  </form>
+</app-default-login-layout>
